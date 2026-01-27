@@ -1,0 +1,16 @@
+# Node
+node_modules/
+.next/
+
+# Python
+__pycache__/
+*.pyc
+.env
+
+# OS
+nul
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
