@@ -9,7 +9,8 @@ psycopg2-binary==2.9.9
 sqlalchemy==2.0.25
 
 # Data processing
-pandas==2.2.0
+# pandas==2.2.0
+pandas==2.1.4
 numpy==1.26.3
 
 # Fuzzy matching and text processing
